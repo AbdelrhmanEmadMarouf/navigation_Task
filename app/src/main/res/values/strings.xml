@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Navigation Lab</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="button">SignUp</string>
+    <string name="login_text">\n</string>
+    <string name="login_button_text">Login</string>
+    <string name="enter_the_home_text">Enter the home text</string>
+    <string name="signUp_Item">SignUp</string>
+    <string name="login_item">Login</string>
+    <string name="home_item">Home</string>
+    <string name="compain">Compain</string>
+    <string name="upper_text">Abdelrhman E,ad</string>
+    <string name="down_text">abdelrhmanemad999@gmail.com</string>
+</resources>
